@@ -10,6 +10,11 @@ Faceless YouTube Shorts pipeline. See `docs/superpowers/specs/2026-05-05-cold-ca
 4. Place `client_secret.json` (from Google Cloud Console) at the path in `.env`.
 5. Run `uv run python -m coldcapital.orchestrator --help`.
 
+## Notes
+
+- `uv sync` will download PyTorch (~530 MB) as a transitive dependency of `openai-whisper`. This is a one-time download.
+- `ffmpeg-python` (used for video metadata only) is unmaintained since 2019. Core video assembly uses `ffmpeg` via subprocess directly. Ensure `ffmpeg` is on your PATH.
+
 ## Common commands
 
 - `uv run pytest -v` run tests

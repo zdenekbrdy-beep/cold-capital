@@ -50,5 +50,5 @@ forbidden_phrases:
 
 upload:
   default_privacy: "private"
-  default_category_id: "27"
+  default_category_id: "27"  # YouTube Education category
   publish_window_et: ["18:00", "22:00"]

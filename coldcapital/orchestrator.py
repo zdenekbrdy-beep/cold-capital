@@ -87,6 +87,7 @@ def cmd_new(cfg: dict, store: StateStore, anth: Anthropic, oai: OpenAI) -> None:
     log.info("voiceover_done", slug=slug)
 
     job.stage = JobStage.VISUALS
+    store.put(job)
     stock_dir = work / "stock"
     all_keywords = job.script.b_roll_keywords + [
         kw for b in job.script.beats for kw in b.b_roll_keywords

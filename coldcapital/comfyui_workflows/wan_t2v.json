@@ -1,0 +1,10 @@
+{
+  "_note": "Replace with real ComfyUI Wan 2.1 T2V workflow exported as API format. Set resolution to 720x1280 (portrait 9:16). Set PROMPT_PLACEHOLDER in the text node input.",
+  "3": {
+    "inputs": {
+      "text": "PROMPT_PLACEHOLDER",
+      "seed": 42
+    },
+    "class_type": "CLIPTextEncode"
+  }
+}

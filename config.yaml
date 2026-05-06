@@ -1,0 +1,54 @@
+channel:
+  name: "Cold Capital"
+  handle: "@coldcapitalhq"
+  language: "en-US"
+
+video:
+  resolution: [1080, 1920]
+  fps: 30
+  target_duration_s: [35, 50]
+  max_shot_duration_s: 4
+
+style:
+  palette:
+    background: "#0a0e1a"
+    accent: "#00d68f"
+    gold: "#d4af37"
+    text: "#ffffff"
+  fonts:
+    headline: "assets/fonts/Inter-Black.ttf"
+    italic: "assets/fonts/Inter-Italic.ttf"
+  caption:
+    max_words_per_line: 4
+    max_lines: 2
+    font_size_px: 100
+    safe_zone_bottom_px: 200
+
+voice:
+  provider: "openai"
+  model: "tts-1-hd"
+  voice_id: "onyx"
+  speed: 1.0
+
+llm:
+  ideation_model: "claude-sonnet-4-6"
+  script_model: "claude-sonnet-4-6"
+
+pillars:
+  - { id: "biases", weight: 0.40, label: "Cognitive biases sabotaging wealth" }
+  - { id: "habits", weight: 0.25, label: "Wealth habits & decision frameworks" }
+  - { id: "counterintuitive", weight: 0.20, label: "Counterintuitive money truths" }
+  - { id: "stories", weight: 0.15, label: "Story-driven case studies" }
+
+forbidden_phrases:
+  - "don't forget to like and subscribe"
+  - "here's the truth"
+  - "INSANE"
+  - "CRAZY"
+  - "you won't believe"
+  - "mind-blowing"
+
+upload:
+  default_privacy: "private"
+  default_category_id: "27"
+  publish_window_et: ["18:00", "22:00"]

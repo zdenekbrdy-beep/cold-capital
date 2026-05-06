@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/videos/
+data/state.json
+*.mp4
+*.mp3
+*.wav
+*.srt
+client_secret*.json
+youtube_token.json
+.pytest_cache/

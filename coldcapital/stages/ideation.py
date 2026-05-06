@@ -9,6 +9,7 @@ PROMPT_PATH = Path(__file__).resolve().parents[1] / "prompts" / "ideation.md"
 FORBIDDEN = [
     "insane", "crazy", "mind-blowing", "you won't believe", "you wont believe",
     "here's the truth", "secret nobody tells",
+    "don't forget to like and subscribe", "dont forget to like",
 ]
 
 
